@@ -1,0 +1,67 @@
+#menu {
+  background: radial-gradient(circle at center, #111 0%, #000 80%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Leaves */
+#m-left-leaf {
+  bottom: 0rem;
+  left: 0;
+  max-width: 10%;
+}
+
+#m-right-leaf {
+  top: 0rem;
+  right: 2rem;
+  max-width: 10%;
+}
+
+/* Tabs */
+.cocktail-tabs button {
+  border-width: 1px;
+  border-color: rgba(255, 255, 255, 0.5);
+  color: rgba(255, 255, 255, 0.5);
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.cocktail-tabs button:hover {
+  color: #ffd700; /* yellow */
+  border-color: #ffd700;
+}
+
+/* Arrows */
+.arrows button {
+  transition: color 0.3s ease;
+}
+
+.arrows button:hover {
+  color: #ffd700;
+}
+
+/* Title */
+#title {
+  max-width: 10rem;
+  font-family: 'Negera';
+  letter-spacing: 2px;
+
+  color: #e7d393;
+}
+.recipe {
+  margin-top: -4rem;
+}
+/* Responsive tweaks */
+@media (max-width: 992px) {
+  .recipe {
+    margin-top: 2rem;
+  }
+}
+
+.details {
+  max-width: 500px;
+}
+.cocktail img {
+  margin-top: -2rem;
+  width: 100%;
+  max-width: 300px;
+}

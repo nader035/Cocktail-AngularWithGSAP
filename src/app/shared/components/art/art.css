@@ -1,0 +1,95 @@
+#art {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  padding: 2rem;
+  margin-top: 5rem;
+  background: radial-gradient(circle at center, #111 0%, #000 100%);
+}
+
+/* العنوان الرئيسي الكبير */
+#art h2 {
+  position: relative;
+  text-align: center;
+  font-family: 'Modern Negra', sans-serif;
+  font-size: clamp(4rem, 20vw, 14rem);
+  white-space: nowrap;
+  line-height: 1;
+  color: #505050;
+  margin-bottom: 2rem;
+}
+
+/* المحتوى الأساسي */
+#art .content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2.5rem;
+  margin-top: 10rem;
+  margin-bottom: 4rem;
+}
+
+@media (min-width: 768px) {
+  #art .content {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 0;
+    margin-bottom: 4rem;
+  }
+}
+
+/* صورة الكوكتيل */
+#art .cocktail-img {
+  position: absolute;
+  margin-top: -12rem;
+  width: 100%;
+  height: 50vh;
+  border-radius: 2rem;
+  overflow: hidden;
+}
+#art .masked-img {
+  mask-image: url(/images/mask-img.png);
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center center;
+  width: 100%;
+  height: 100%;
+}
+
+#art .masked-container {
+  position: relative;
+}
+/* Masked container */
+#art .masked-container h2 {
+  font-family: 'Negra', sans-serif;
+  text-align: center;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: #fff;
+}
+
+#art .masked-container div {
+  margin-top: -5rem;
+  text-align: center;
+  padding: 0 1.25rem;
+  width: 100%;
+  opacity: 0;
+}
+@media (max-width: 768px) {
+  #art .masked-container div {
+    margin-top: -12rem;
+  }
+}
+#art .masked-container h3 {
+  font-family: serif;
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+#art .masked-container p {
+  font-size: 1.1rem;
+  color: #ddd;
+}

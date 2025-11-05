@@ -1,0 +1,34 @@
+<section id="cocktails" class="noisy">
+  <img class="leaf left-leaf-cocktail" src="/images/cocktail-left-leaf.png" alt="" id="left-leaf-cocktail"/>
+  <img class="leaf right-leaf-cocktail" src="/images/cocktail-right-leaf.png" alt="" />
+  <div class="list d-flex">
+    <div class="popular">
+      <h2>Most popular cocktails:</h2>
+      <ul>
+        @for (cocktail of cocktailList; track $index) {
+        <li>
+          <div>
+            <h3>{{ cocktail.name }}</h3>
+            <p>{{ cocktail.country }} | {{ cocktail.detail }}</p>
+          </div>
+          <span>- {{ cocktail.price }}</span>
+        </li>
+        }
+      </ul>
+    </div>
+    <div class="loved">
+      <h2>Most loved cocktails:</h2>
+      <ul>
+        @for (mock of mockTailLists; track $index) {
+        <li>
+          <div>
+            <h3>{{ mock.name }}</h3>
+            <p>{{ mock.country }} | {{ mock.detail }}</p>
+          </div>
+          <span>- {{ mock.price }}</span>
+        </li>
+        }
+      </ul>
+    </div>
+  </div>
+</section>

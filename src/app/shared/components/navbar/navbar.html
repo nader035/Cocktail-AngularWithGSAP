@@ -1,0 +1,34 @@
+<!-- <nav>
+  <div
+    class="p-3 d-flex flex-column flex-md-row align-items-center justify-content-center justify-content-md-between flex-wrap"
+  >
+    <a routerLink="/home" class="d-flex gap-2 justify-content-center align-items-center">
+
+    </a>
+    <ul class="nav gap-4 mt-3">
+      @for (link of navLinks; track $index) {
+      <li>
+        <a [id]="link.id" [routerLink]="link.path">{{ link.title }}</a>
+      </li>
+
+      }
+    </ul>
+  </div>
+</nav> -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container justify-content-center justify-content-md-between">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <img src="images/logo.png" alt="" />
+      <p class="m-0 text-white">Valvet Pour</p></a
+    >
+    <ul class="nav">
+      @for (link of navLinks; track $index) {
+      <li class="nav-item">
+        <a class="nav-link pointer-event" (click)="scrollToSection($event, link.id)">{{
+          link.title
+        }}</a>
+      </li>
+      }
+    </ul>
+  </div>
+</nav>

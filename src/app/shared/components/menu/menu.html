@@ -1,0 +1,94 @@
+<section
+  id="menu"
+  aria-labelledby="menu-heading"
+  class="position-relative w-100 py-5 px-3 px-xxl-0"
+>
+  <img
+    src="/images/slider-left-leaf.png"
+    alt="left-leaf"
+    id="m-left-leaf"
+    class="position-absolute bottom-0 start-0 img-fluid w-25 w-md-auto"
+  />
+  <img
+    src="/images/slider-right-leaf.png"
+    alt="right-leaf"
+    id="m-right-leaf"
+    class="position-absolute top-0 end-0 img-fluid w-25 w-md-auto"
+  />
+
+  <h2 id="menu-heading" class="visually-hidden">Cocktail Menu</h2>
+
+  <!-- Tabs -->
+  <nav class="cocktail-tabs container text-center my-5" aria-label="Cocktail Navigation">
+    <div class="row justify-content-center g-4">
+      <!-- Example of tab button -->
+      @for (cocktail of allCocktails; track $index) {
+      <div class="col-6 col-md-3">
+        <button
+          type="button"
+          class="btn border-bottom w-100 fs-5 font-modern-negra py-2"
+          [class.text-white]="$index === currentIndex()"
+          [class.border-white]="$index === currentIndex()"
+          [class.text-white-50]="$index !== currentIndex()"
+          [class.border-white-50]="$index !== currentIndex()"
+          (click)="goToSlide($index)"
+        >
+          {{ cocktail.name }}
+        </button>
+      </div>
+      }
+    </div>
+  </nav>
+
+  <!-- Content -->
+  <div
+    class="content container position-relative d-flex flex-column align-items-center justify-content-between"
+  >
+    <!-- Arrows -->
+    <div class="arrows d-flex justify-content-between w-100 position-absolute">
+      <button
+        type="button"
+        class="btn text-white d-flex flex-column align-items-center gap-2"
+        (click)="goToSlide(currentIndex() - 1)"
+      >
+        <span class="fs-3 d-none d-md-block font-modern-negra">{{ prevCocktail().name }}</span>
+        <img src="/images/right-arrow.png" alt="right-arrow" aria-hidden="true" class="img-fluid" />
+      </button>
+
+      <button
+        type="button"
+        class="btn text-white d-flex flex-column align-items-center gap-2"
+        (click)="goToSlide(currentIndex() + 1)"
+      >
+        <span class="fs-3 d-none d-md-block font-modern-negra">{{ nextCocktail().name }}</span>
+        <img src="/images/left-arrow.png" alt="left-arrow" aria-hidden="true" class="img-fluid" />
+      </button>
+    </div>
+
+    <!-- Cocktail image -->
+    <div class="cocktail d-flex justify-content-center mt-5">
+      <img
+        [src]="currentCocktail().image"
+        class="img-fluid object-fit-contain"
+        style="height: 60vh"
+      />
+    </div>
+
+    <!-- Recipe -->
+    <div
+      class="recipe d-flex flex-column flex-sm-row align-items-center justify-content-between w-100 position-relative gap-4"
+    >
+      <div class="info text-center text-md-start flex-sm-row align-items-center" #contentRef>
+        <p class="text-white">Recipe for:</p>
+        <p id="title" class="recipe-name display-5 fw-bold font-modern-negra">
+          {{ currentCocktail().name }}
+        </p>
+      </div>
+
+      <div class="details text-md-start">
+        <h2 class="fw-bold font-serif text-white">{{ currentCocktail().title }}</h2>
+        <p class="lead pe-md-3 text-white">{{ currentCocktail().description }}</p>
+      </div>
+    </div>
+  </div>
+</section>

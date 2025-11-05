@@ -1,0 +1,139 @@
+#contact {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding: 4rem 1rem 0rem;
+  text-align: center;
+  background: radial-gradient(circle at center, rgba(255, 255, 255, 0.17) 1%, rgb(0, 0, 0) 40%);
+  margin-top: 0;
+}
+
+@media (max-width: 768px) {
+  #contact {
+    padding: 4rem 1rem 3rem;
+  }
+}
+
+/* أوراق الزينة */
+#f-left-leaf {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  width: 25%;
+}
+
+@media (min-width: 992px) {
+  #f-left-leaf {
+    width: auto;
+  }
+}
+
+#f-right-leaf {
+  position: absolute;
+  top: 0rem;
+  right: -1rem;
+  pointer-events: none;
+  display: none;
+  width: 21%;
+}
+
+@media (min-width: 992px) {
+  #f-right-leaf {
+    display: block;
+  }
+}
+
+/* المحتوى */
+#contact .content {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 4rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2.5rem;
+}
+
+@media (min-width: 992px) {
+  #contact .content {
+    padding: 7rem 0;
+  }
+}
+
+@media (min-width: 1536px) {
+  #contact .content {
+    padding: 8rem 0;
+  }
+}
+
+#contact .content h2 {
+  font-family: 'Modern Negra', sans-serif;
+  font-size: 3rem;
+  transform: translateY(5px);
+}
+
+@media (min-width: 992px) {
+  #contact .content h2 {
+    font-size: 3.75rem;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 1536px) {
+  #contact .content h2 {
+    font-size: 5rem;
+  }
+}
+
+#contact .content h3 {
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+@media (min-width: 1200px) {
+  #contact .content h3 {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 1536px) {
+  #contact .content h3 {
+    font-size: 1.125rem;
+  }
+}
+
+#contact .content p {
+  font-size: 0.9rem;
+}
+
+@media (min-width: 992px) {
+  #contact .content p {
+    font-size: 1.4rem;
+  }
+}
+
+@media (min-width: 1536px) {
+  #contact .content p {
+    font-size: 1.75rem;
+  }
+}
+
+/* صورة المشروب */
+#contact .drink-img {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  pointer-events: none;
+  width: 33%;
+}
+
+@media (min-width: 992px) {
+  #contact .drink-img {
+    width: 24rem;
+  }
+}

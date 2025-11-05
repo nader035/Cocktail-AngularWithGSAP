@@ -1,0 +1,9 @@
+p {
+  font-family: 'Mona Sans', sans-serif;
+}
+nav {
+  height: 60px;
+}
+.nav-link {
+  color: white;
+}

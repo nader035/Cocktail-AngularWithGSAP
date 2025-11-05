@@ -1,0 +1,198 @@
+.noisy {
+  min-height: 100dvh;
+  width: 100%;
+  background: url('/images/noise.png');
+  padding-top: 128px;
+  overflow: hidden;
+}
+.title {
+  font-size: clamp(6rem, 20vw, 18rem);
+  font-family: 'Negera';
+  text-transform: uppercase;
+  letter-spacing: -2px;
+  text-align: center;
+  color: #0000;
+  background: linear-gradient(#fff, #898989);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.left-leaf {
+  position: absolute;
+  left: 0;
+  top: 40rem;
+  width: 33.333333%;
+}
+.right-leaf {
+  position: absolute;
+  right: 0;
+  top: 20rem;
+  width: 6rem;
+}
+
+@media (min-width: 768px) {
+  .left-leaf {
+    top: 5rem; /* top-20 */
+    bottom: auto;
+    width: auto;
+  }
+  .right-leaf {
+    top: auto;
+    width: auto;
+  }
+}
+
+/* شاشات xl (min-width: 1280px) */
+@media (min-width: 1280px) {
+  .left-leaf {
+    top: 9rem;
+  }
+  .right-leaf {
+    top: 0;
+  }
+}
+
+@media (min-width: 1536px) {
+  .left-leaf {
+    top: 13rem;
+  }
+  .right-leaf {
+    top: 3rem;
+  }
+}
+
+.hero-body {
+  position: absolute;
+  left: 50%;
+  top: auto;
+  bottom: auto;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-left: 1.25rem; /* px-5 */
+  padding-right: 1.25rem;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+}
+
+/* lg:bottom-20 → عند الشاشات الكبيرة */
+
+/* md:top-[30vh] */
+@media (min-width: 768px) {
+  .hero-body {
+    top: 60vh;
+  }
+}
+
+/* -------------------------------------------------- */
+/* المحتوى الداخلي */
+.hero-body .content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2.5rem; /* gap-10 */
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  color: white;
+}
+
+/* lg:flex-row lg:items-end */
+@media (min-width: 1024px) {
+  .hero-body .content {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+}
+
+/* -------------------------------------------------- */
+/* الفقرة الثانية */
+.hero-body .content p:nth-of-type(2) {
+  font-family: 'Negera';
+  font-size: 3.75rem; /* text-6xl */
+  line-height: 1;
+  color: #e7d393; /* text-yellow (تقريبي) */
+  max-width: 36rem; /* max-w-xl */
+}
+
+/* -------------------------------------------------- */
+/* آخر فقرة */
+.hero-body .content p:last-of-type {
+  text-align: center;
+  max-width: 20rem;
+}
+
+@media (min-width: 1536px) {
+  .hero-body .content p:last-of-type {
+    text-align: start; /* 2xl:text-start */
+  }
+}
+
+/* -------------------------------------------------- */
+/* قسم view-cocktails */
+.hero-body .content .view-cocktails {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 1.25rem; /* space-y-5 */
+  font-size: 1.125rem; /* text-lg */
+  width: 100%;
+}
+
+/* lg:max-w-2xs (18rem), md:max-w-xs (20rem) */
+@media (min-width: 768px) {
+  .hero-body .content .view-cocktails {
+    max-width: 20rem;
+  }
+}
+@media (min-width: 1024px) {
+  .hero-body .content .view-cocktails {
+    max-width: 18rem;
+  }
+}
+
+/* الفقرات داخل view-cocktails */
+.hero-body .content .view-cocktails p {
+  text-align: left;
+}
+
+/* الروابط داخل view-cocktails */
+.hero-body .content .view-cocktails a {
+  font-weight: 600; /* font-semibold */
+  opacity: 0.8;
+  transition: color 0.3s ease;
+}
+
+.hero-body .content .view-cocktails a:hover {
+  color: #e7d393; /* hover:text-yellow */
+}
+
+@media (min-width: 1536px) {
+  .hero-body .content .view-cocktails a {
+    text-align: start; /* 2xl:text-start */
+  }
+}
+.video-wrapper {
+  position: absolute;
+  inset: 0;
+}
+
+.video-element {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+  object-position: bottom;
+  z-index: -1;
+}
+
+@media (min-width: 768px) {
+  .video-element {
+    height: 80%;
+    object-fit: contain;
+  }
+}
